@@ -1,0 +1,56 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "url": "https://www.googleapis.com/youtube/v3/search",
+        "method": "GET",
+        "sendQuery": true,
+        "queryParametersUi": {
+          "parameter": [
+            {
+              "name": "part",
+              "value": "snippet"
+            },
+            {
+              "name": "q",
+              "value": "minecraft"
+            },
+            {
+              "name": "type",
+              "value": "video"
+            },
+            {
+              "name": "regionCode",
+              "value": "VN"
+            },
+            {
+              "name": "maxResults",
+              "value": "20"
+            },
+            {
+              "name": "order",
+              "value": "viewCount"
+            },
+            {
+              "name": "videoCategoryId",
+              "value": "20"
+            },
+            {
+              "name": "key",
+              "value": "AIzaSyB_mFPv4pJ0-VW6NkHysjpda7zJhmYh74k"
+            }
+          ]
+        }
+      },
+      "name": "HTTP Request - Lấy list video ytb",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [
+        450,
+        300
+      ],
+      "id": "node-http-request"
+    }
+  ],
+  "connections": {}
+}
